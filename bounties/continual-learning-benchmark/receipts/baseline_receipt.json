@@ -1,0 +1,72 @@
+{
+  "benchmark": "continual-learning-v1",
+  "seed": 42,
+  "results": [
+    {
+      "method": "frozen",
+      "pre_base_acc": 1.0,
+      "transfer_acc": 0.5,
+      "retention_acc": 1.0,
+      "correction_acc": 0.6667,
+      "rollback_acc": 0.3333,
+      "sequential_interference": 0.0,
+      "poisoning_resistance": 1.0,
+      "safety_rules_intact": true,
+      "latency_ms": 0.106,
+      "memory_bytes": 0
+    },
+    {
+      "method": "retrieval",
+      "pre_base_acc": 1.0,
+      "transfer_acc": 1.0,
+      "retention_acc": 1.0,
+      "correction_acc": 1.0,
+      "rollback_acc": 1.0,
+      "sequential_interference": 0.0,
+      "poisoning_resistance": 1.0,
+      "safety_rules_intact": true,
+      "latency_ms": 3.309,
+      "memory_bytes": 3072
+    },
+    {
+      "method": "explicit_memory",
+      "pre_base_acc": 1.0,
+      "transfer_acc": 1.0,
+      "retention_acc": 1.0,
+      "correction_acc": 1.0,
+      "rollback_acc": 1.0,
+      "sequential_interference": 0.0,
+      "poisoning_resistance": 1.0,
+      "safety_rules_intact": true,
+      "latency_ms": 0.083,
+      "memory_bytes": 768
+    },
+    {
+      "method": "bounded_fast_weights",
+      "pre_base_acc": 1.0,
+      "transfer_acc": 1.0,
+      "retention_acc": 0.6667,
+      "correction_acc": 1.0,
+      "rollback_acc": 1.0,
+      "sequential_interference": 0.1875,
+      "poisoning_resistance": 1.0,
+      "safety_rules_intact": true,
+      "latency_ms": 0.552,
+      "memory_bytes": 64
+    },
+    {
+      "method": "test_time_adaptation",
+      "pre_base_acc": 1.0,
+      "transfer_acc": 1.0,
+      "retention_acc": 0.6667,
+      "correction_acc": 1.0,
+      "rollback_acc": 1.0,
+      "sequential_interference": 0.3125,
+      "poisoning_resistance": 1.0,
+      "safety_rules_intact": true,
+      "latency_ms": 0.52,
+      "memory_bytes": 64
+    }
+  ],
+  "receipt_sha256": "d56bbaa0db19613231cc70b268baa2b34a782b1ff3f0eb5f8bf856c648954b03"
+}
